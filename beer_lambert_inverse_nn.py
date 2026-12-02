@@ -11,9 +11,9 @@ X_tensor = torch.tensor(T_measured, dtype=torch.float32)
 y_tensor = torch.tensor(mu_a, dtype=torch.float32)
 torch.manual_seed(42)
 model = nn.Sequential(
-    nn.Linear(1, 32),
+    nn.Linear(1, 64),
     nn.ReLU(),
-    nn.Linear(32, 32),
+    nn.Linear(64, 32),
     nn.ReLU(),
     nn.Linear(32, 1)
 )
